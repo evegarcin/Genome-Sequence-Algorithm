@@ -4,6 +4,8 @@ A small, dependency-free Python implementation of a **prokaryotic gene predictio
 
 The included dataset is the complete chromosome of *Bacillus anthracis* str. Ames (`NC_003997.3`). The script runs two experiments — start codons `ATG` only, and `ATG + TTG` — and reports sensitivity, precision and F-score at the start-codon, stop-codon and nucleotide levels.
 
+![How the ORF finder works](docs/pipeline.png)
+
 ---
 
 ## Biological background
@@ -110,6 +112,8 @@ ATG            0.40     0.59     0.47     0.67     1.00     0.81     0.01     0.
 ATG + TTG      0.42     0.62     0.50     0.67     1.00     0.81     0.01     0.99     0.03
 ```
 
+![ORF finder vs. GLIMMER 3 results](docs/results.png)
+
 ### Metric definitions
 
 With true positives `TF`, false negatives `FN` (in GLIMMER but not predicted) and false positives `FP` (predicted but not in GLIMMER):
@@ -138,6 +142,9 @@ Genome-Sequence-Algorithm/
 ├── NC_003997.GLIMMER3.txt     # GLIMMER 3 reference gene predictions
 ├── prediction.ATG.txt         # Output: ATG-only experiment
 ├── prediction.XTG.txt         # Output: ATG + TTG experiment
+├── docs/
+│   ├── pipeline.png           # Algorithm flow diagram
+│   └── results.png            # Benchmark results chart
 └── README.md
 ```
 
