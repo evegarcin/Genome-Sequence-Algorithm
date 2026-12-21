@@ -132,7 +132,7 @@ Fs (F-score)     = 2 * Sn * Sp / (Sn + Sp)
 ## Project structure
 
 ```text
-GenomeAlorithm/
+Genome-Sequence-Algorithm/
 ├── project.py                 # ORF finder, GLIMMER parser, metrics, report
 ├── NC_003997.txt              # Bacillus anthracis str. Ames genome (FASTA)
 ├── NC_003997.GLIMMER3.txt     # GLIMMER 3 reference gene predictions
